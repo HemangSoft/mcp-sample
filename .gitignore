@@ -1,0 +1,7 @@
+/mcp-client/.env
+/mcp-client/venv/
+/mcp-client/__pycache__/
+
+/mcp-server/node_modules/
+/mcp-server/package-lock.json
+/tmp
